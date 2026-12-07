@@ -1,6 +1,8 @@
 # Flandre Dot｜二小姐动画素材
 
-非官方东方 Project 二次创作。可从 [Releases](../../releases/latest) 下载整组 ZIP，也可单独取用仓库里的成品。
+**[下载完整动画与插槽 ZIP（v1.0.0）](https://github.com/XN-PHL/Art-Assets-Flandre-Dot/releases/download/v1.0.0/Flandre-Dot-Animations-v1.0.0.zip)** · [发布页](../../releases/tag/v1.0.0)
+
+非官方东方 Project 二次创作。可下载整组 ZIP，也可单独取用仓库里的成品。
 
 - **current/**：当前头像、透明动画图集、73 张逐槽 PNG 和坐标映射。图集 1536 × 2288，8 列 × 11 行，每格 192 × 208，左上为原点；9 类基本动作共 57 格，另有 16 向视线。
 - **base-previews/**：基础动作、失败蹲防、跑跳、视线等既有 GIF 及总览视频。这些是制作时的预览，不是从当前图集重新导出的。
