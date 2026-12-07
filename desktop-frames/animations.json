@@ -1,0 +1,392 @@
+{
+  "idle": {
+    "durations": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "frames": 6,
+    "files": [
+      "idle/00.png",
+      "idle/01.png",
+      "idle/02.png",
+      "idle/03.png",
+      "idle/04.png",
+      "idle/05.png"
+    ]
+  },
+  "running-right": {
+    "durations": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "frames": 8,
+    "files": [
+      "running-right/00.png",
+      "running-right/01.png",
+      "running-right/02.png",
+      "running-right/03.png",
+      "running-right/04.png",
+      "running-right/05.png",
+      "running-right/06.png",
+      "running-right/07.png"
+    ]
+  },
+  "running-left": {
+    "durations": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "frames": 8,
+    "files": [
+      "running-left/00.png",
+      "running-left/01.png",
+      "running-left/02.png",
+      "running-left/03.png",
+      "running-left/04.png",
+      "running-left/05.png",
+      "running-left/06.png",
+      "running-left/07.png"
+    ]
+  },
+  "waving": {
+    "durations": [
+      130,
+      130,
+      130,
+      130
+    ],
+    "frames": 4,
+    "files": [
+      "waving/00.png",
+      "waving/01.png",
+      "waving/02.png",
+      "waving/03.png"
+    ]
+  },
+  "jumping": {
+    "durations": [
+      110,
+      110,
+      110,
+      110,
+      110
+    ],
+    "frames": 5,
+    "files": [
+      "jumping/00.png",
+      "jumping/01.png",
+      "jumping/02.png",
+      "jumping/03.png",
+      "jumping/04.png"
+    ]
+  },
+  "failed": {
+    "durations": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "frames": 8,
+    "files": [
+      "failed/00.png",
+      "failed/01.png",
+      "failed/02.png",
+      "failed/03.png",
+      "failed/04.png",
+      "failed/05.png",
+      "failed/06.png",
+      "failed/07.png"
+    ]
+  },
+  "waiting": {
+    "durations": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "frames": 6,
+    "files": [
+      "waiting/00.png",
+      "waiting/01.png",
+      "waiting/02.png",
+      "waiting/03.png",
+      "waiting/04.png",
+      "waiting/05.png"
+    ]
+  },
+  "running": {
+    "durations": [
+      130,
+      130,
+      130,
+      130,
+      130,
+      130
+    ],
+    "frames": 6,
+    "files": [
+      "running/00.png",
+      "running/01.png",
+      "running/02.png",
+      "running/03.png",
+      "running/04.png",
+      "running/05.png"
+    ]
+  },
+  "review": {
+    "durations": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "frames": 6,
+    "files": [
+      "review/00.png",
+      "review/01.png",
+      "review/02.png",
+      "review/03.png",
+      "review/04.png",
+      "review/05.png"
+    ]
+  },
+  "received": {
+    "durations": [
+      340,
+      100,
+      140,
+      180,
+      200,
+      300
+    ],
+    "frames": 6,
+    "files": [
+      "received/00.png",
+      "received/01.png",
+      "received/02.png",
+      "received/03.png",
+      "received/04.png",
+      "received/05.png"
+    ]
+  },
+  "retry": {
+    "durations": [
+      340,
+      130,
+      180,
+      260,
+      180,
+      300
+    ],
+    "frames": 6,
+    "files": [
+      "retry/00.png",
+      "retry/01.png",
+      "retry/02.png",
+      "retry/03.png",
+      "retry/04.png",
+      "retry/05.png"
+    ]
+  },
+  "clue": {
+    "durations": [
+      340,
+      100,
+      170,
+      430,
+      210,
+      300
+    ],
+    "frames": 6,
+    "files": [
+      "clue/00.png",
+      "clue/01.png",
+      "clue/02.png",
+      "clue/03.png",
+      "clue/04.png",
+      "clue/05.png"
+    ]
+  },
+  "complete": {
+    "durations": [
+      340,
+      140,
+      170,
+      310,
+      220,
+      300
+    ],
+    "frames": 6,
+    "files": [
+      "complete/00.png",
+      "complete/01.png",
+      "complete/02.png",
+      "complete/03.png",
+      "complete/04.png",
+      "complete/05.png"
+    ]
+  },
+  "answer": {
+    "durations": [
+      340,
+      140,
+      210,
+      170,
+      230,
+      350
+    ],
+    "frames": 6,
+    "files": [
+      "answer/00.png",
+      "answer/01.png",
+      "answer/02.png",
+      "answer/03.png",
+      "answer/04.png",
+      "answer/05.png"
+    ]
+  },
+  "approval": {
+    "durations": [
+      340,
+      150,
+      180,
+      320,
+      160,
+      360
+    ],
+    "frames": 6,
+    "files": [
+      "approval/00.png",
+      "approval/01.png",
+      "approval/02.png",
+      "approval/03.png",
+      "approval/04.png",
+      "approval/05.png"
+    ]
+  },
+  "paused": {
+    "durations": [
+      300,
+      140,
+      190,
+      330,
+      140,
+      380
+    ],
+    "frames": 6,
+    "files": [
+      "paused/00.png",
+      "paused/01.png",
+      "paused/02.png",
+      "paused/03.png",
+      "paused/04.png",
+      "paused/05.png"
+    ]
+  },
+  "cancelled": {
+    "durations": [
+      260,
+      120,
+      150,
+      230,
+      200,
+      350
+    ],
+    "frames": 6,
+    "files": [
+      "cancelled/00.png",
+      "cancelled/01.png",
+      "cancelled/02.png",
+      "cancelled/03.png",
+      "cancelled/04.png",
+      "cancelled/05.png"
+    ]
+  },
+  "overload": {
+    "durations": [
+      320,
+      120,
+      330,
+      300
+    ],
+    "frames": 4,
+    "files": [
+      "overload/00.png",
+      "overload/01.png",
+      "overload/02.png",
+      "overload/03.png"
+    ]
+  },
+  "failure-light": {
+    "durations": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "frames": 8,
+    "files": [
+      "failure-light/00.png",
+      "failure-light/01.png",
+      "failure-light/02.png",
+      "failure-light/03.png",
+      "failure-light/04.png",
+      "failure-light/05.png",
+      "failure-light/06.png",
+      "failure-light/07.png"
+    ]
+  },
+  "failure-severe": {
+    "durations": [
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "frames": 8,
+    "files": [
+      "failure-severe/00.png",
+      "failure-severe/01.png",
+      "failure-severe/02.png",
+      "failure-severe/03.png",
+      "failure-severe/04.png",
+      "failure-severe/05.png",
+      "failure-severe/06.png",
+      "failure-severe/07.png"
+    ]
+  }
+}

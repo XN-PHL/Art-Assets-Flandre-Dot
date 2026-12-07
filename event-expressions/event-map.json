@@ -1,0 +1,79 @@
+{
+  "task_received": {
+    "preview": "received.gif",
+    "keyframes": 6,
+    "play_once_ms": 1270,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "task_retry": {
+    "preview": "retry.gif",
+    "keyframes": 6,
+    "play_once_ms": 1395,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "key_clue_found": {
+    "preview": "clue.gif",
+    "keyframes": 6,
+    "play_once_ms": 1555,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "task_completed": {
+    "preview": "complete.gif",
+    "keyframes": 6,
+    "play_once_ms": 1495,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "awaiting_answer": {
+    "preview": "answer.gif",
+    "keyframes": 6,
+    "play_once_ms": 1440,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "awaiting_approval": {
+    "preview": "approval.gif",
+    "keyframes": 6,
+    "play_once_ms": 1510,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "task_paused": {
+    "preview": "paused.gif",
+    "keyframes": 6,
+    "play_once_ms": 1480,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "task_cancelled": {
+    "preview": "cancelled.gif",
+    "keyframes": 6,
+    "play_once_ms": 1315,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "task_overload": {
+    "preview": "overload.gif",
+    "keyframes": 4,
+    "play_once_ms": 1070,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "failure_light": {
+    "preview": "failure-light.gif",
+    "keyframes": 8,
+    "play_once_ms": 1120,
+    "preview_loop": true,
+    "platform_binding": null
+  },
+  "failure_severe": {
+    "preview": "failure-severe.gif",
+    "keyframes": 8,
+    "play_once_ms": 1120,
+    "preview_loop": true,
+    "platform_binding": null
+  }
+}

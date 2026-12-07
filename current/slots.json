@@ -1,0 +1,747 @@
+{
+  "sprite": "spritesheet.png",
+  "width": 1536,
+  "height": 2288,
+  "columns": 8,
+  "rows": 11,
+  "cell_width": 192,
+  "cell_height": 208,
+  "position_origin": "top-left",
+  "index_base": 0,
+  "states": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frame_count": 6,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 0,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/idle/05.png"
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frame_count": 8,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/05.png"
+        },
+        {
+          "column": 6,
+          "x": 1152,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/06.png"
+        },
+        {
+          "column": 7,
+          "x": 1344,
+          "y": 208,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-right/07.png"
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frame_count": 8,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/05.png"
+        },
+        {
+          "column": 6,
+          "x": 1152,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/06.png"
+        },
+        {
+          "column": 7,
+          "x": 1344,
+          "y": 416,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running-left/07.png"
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frame_count": 4,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 624,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waving/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 624,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waving/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 624,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waving/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 624,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waving/03.png"
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frame_count": 5,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 832,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/jumping/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 832,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/jumping/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 832,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/jumping/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 832,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/jumping/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 832,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/jumping/04.png"
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frame_count": 8,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/05.png"
+        },
+        {
+          "column": 6,
+          "x": 1152,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/06.png"
+        },
+        {
+          "column": 7,
+          "x": 1344,
+          "y": 1040,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/failed/07.png"
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frame_count": 6,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 1248,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/waiting/05.png"
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frame_count": 6,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 1456,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/running/05.png"
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frame_count": 6,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 1664,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": null,
+          "png": "frames/review/05.png"
+        }
+      ]
+    },
+    {
+      "state": "look-row-9",
+      "row": 9,
+      "frame_count": 8,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "000",
+          "png": "frames/look-row-9/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "022.5",
+          "png": "frames/look-row-9/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "045",
+          "png": "frames/look-row-9/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "067.5",
+          "png": "frames/look-row-9/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "090",
+          "png": "frames/look-row-9/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "112.5",
+          "png": "frames/look-row-9/05.png"
+        },
+        {
+          "column": 6,
+          "x": 1152,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "135",
+          "png": "frames/look-row-9/06.png"
+        },
+        {
+          "column": 7,
+          "x": 1344,
+          "y": 1872,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "157.5",
+          "png": "frames/look-row-9/07.png"
+        }
+      ]
+    },
+    {
+      "state": "look-row-10",
+      "row": 10,
+      "frame_count": 8,
+      "slots": [
+        {
+          "column": 0,
+          "x": 0,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "180",
+          "png": "frames/look-row-10/00.png"
+        },
+        {
+          "column": 1,
+          "x": 192,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "202.5",
+          "png": "frames/look-row-10/01.png"
+        },
+        {
+          "column": 2,
+          "x": 384,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "225",
+          "png": "frames/look-row-10/02.png"
+        },
+        {
+          "column": 3,
+          "x": 576,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "247.5",
+          "png": "frames/look-row-10/03.png"
+        },
+        {
+          "column": 4,
+          "x": 768,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "270",
+          "png": "frames/look-row-10/04.png"
+        },
+        {
+          "column": 5,
+          "x": 960,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "292.5",
+          "png": "frames/look-row-10/05.png"
+        },
+        {
+          "column": 6,
+          "x": 1152,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "315",
+          "png": "frames/look-row-10/06.png"
+        },
+        {
+          "column": 7,
+          "x": 1344,
+          "y": 2080,
+          "width": 192,
+          "height": 208,
+          "direction_degrees": "337.5",
+          "png": "frames/look-row-10/07.png"
+        }
+      ]
+    }
+  ]
+}
