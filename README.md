@@ -1,8 +1,18 @@
 # Flandre Dot｜二小姐动画素材
 
-**[下载完整动画与插槽 ZIP（v1.0.0）](https://github.com/XN-PHL/Art-Assets-Flandre-Dot/releases/download/v1.0.0/Flandre-Dot-Animations-v1.0.0.zip)** · [发布页](../../releases/tag/v1.0.0)
+非官方东方 Project 二次创作。素材包内含透明动画图集、73 张逐槽 PNG 和 11 个事件动图，可接入自己的播放器。
 
-非官方东方 Project 二次创作。可下载整组 ZIP，也可单独取用仓库里的成品。
+**[下载完整动画与插槽 ZIP（v1.0.0，23.1 MB）](https://github.com/XN-PHL/Art-Assets-Flandre-Dot/releases/download/v1.0.0/Flandre-Dot-Animations-v1.0.0.zip)** · [发布页](https://github.com/XN-PHL/Art-Assets-Flandre-Dot/releases/tag/v1.0.0)
+
+![二小姐的「收到」事件动图](https://raw.githubusercontent.com/XN-PHL/Art-Assets-Flandre-Dot/v1.0.0/event-expressions/received.gif)
+
+[查看「完成」动图](https://raw.githubusercontent.com/XN-PHL/Art-Assets-Flandre-Dot/v1.0.0/event-expressions/complete.gif) · [素材使用范围](USAGE.md)
+
+## 从发布页下载
+
+在 **Assets** 中选择 `Flandre-Dot-Animations-v1.0.0.zip` 即可取得完整素材包。下方的 `Source code (zip)` 和 `Source code (tar.gz)` 是 GitHub 自动生成的仓库快照。
+
+## 素材目录
 
 - **current/**：当前头像、透明动画图集、73 张逐槽 PNG 和坐标映射。图集 1536 × 2288，8 列 × 11 行，每格 192 × 208，左上为原点；9 类基本动作共 57 格，另有 16 向视线。
 - **base-previews/**：基础动作、失败蹲防、跑跳、视线等既有 GIF 及总览视频。这些是制作时的预览，不是从当前图集重新导出的。
